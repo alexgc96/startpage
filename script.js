@@ -390,7 +390,7 @@ document.addEventListener('keydown', e => {
         return
     }
 
-    if (e.key === '`') {
+    if (e.code === 'Backquote') {
         e.preventDefault()
         cycleTheme()
         return
