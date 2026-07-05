@@ -341,7 +341,7 @@ function closeHelp() {
 helpBackdrop.addEventListener('click', closeHelp)
 
 // ─── Global keyboard routing ──────────────────────────────────────────────────
-// [ → toggle notes   ] → toggle tasks   ⌥s → cycle themes   ? → toggle help   Esc → close all   any printable → search
+// [ → toggle notes   ] → toggle tasks   ` → cycle themes   ? → toggle help   Esc → close all   any printable → search
 
 document.addEventListener('keydown', e => {
     const searchActive = searchOverlay.classList.contains('active')
@@ -390,7 +390,7 @@ document.addEventListener('keydown', e => {
         return
     }
 
-    if (e.altKey && e.code === 'KeyS') {
+    if (e.key === '`') {
         e.preventDefault()
         cycleTheme()
         return
