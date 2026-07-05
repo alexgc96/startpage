@@ -142,7 +142,7 @@ searchBackdrop.addEventListener('click', closeSearch)
 
 function submitSearch() {
     const q = searchInput.value.trim()
-    if (q) window.location.href = 'https://www.google.com/search?q=' + encodeURIComponent(q)
+    if (q) window.open('https://www.google.com/search?q=' + encodeURIComponent(q), '_blank', 'noopener,noreferrer')
     closeSearch()
 }
 
@@ -341,7 +341,7 @@ function closeHelp() {
 helpBackdrop.addEventListener('click', closeHelp)
 
 // ─── Global keyboard routing ──────────────────────────────────────────────────
-// [ → toggle notes   ] → toggle tasks   t → cycle themes   ? → toggle help   Esc → close all   any printable → search
+// [ → toggle notes   ] → toggle tasks   ⌥t → cycle themes   ? → toggle help   Esc → close all   any printable → search
 
 document.addEventListener('keydown', e => {
     const searchActive = searchOverlay.classList.contains('active')
@@ -390,7 +390,7 @@ document.addEventListener('keydown', e => {
         return
     }
 
-    if (e.key === 't') {
+    if (e.altKey && e.code === 'KeyT') {
         e.preventDefault()
         cycleTheme()
         return
