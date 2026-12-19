@@ -17,7 +17,7 @@ const weatherDescriptions = {
 }
 
 // ─── Theme management ─────────────────────────────────────────────────────
-const THEMES = ['default', 'everforest', 'gruvbox']
+const THEMES = ['default', 'everforest', 'gruvbox', 'gotham', 'cyberpunk', 'matrix', 'phosphor', 'unix', 'tokyonight', 'synthwave', 'nord']
 
 function loadTheme() {
     return localStorage.getItem('startpage_theme') || 'default'

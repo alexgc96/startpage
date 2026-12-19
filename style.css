@@ -16,6 +16,54 @@ body[data-theme='gruvbox'] {
 	--accent: #fabd2f;
 }
 
+body[data-theme='gotham'] {
+	--bg: #0a0f14;
+	--text: #99d1ce;
+	--accent: #d26937;
+}
+
+body[data-theme='cyberpunk'] {
+	--bg: #0d0221;
+	--text: #00fff9;
+	--accent: #ff2a6d;
+}
+
+body[data-theme='matrix'] {
+	--bg: #000000;
+	--text: #00ff41;
+	--accent: #008f11;
+}
+
+body[data-theme='phosphor'] {
+	--bg: #0c0c0c;
+	--text: #ffb000;
+	--accent: #ff8c00;
+}
+
+body[data-theme='unix'] {
+	--bg: #000000;
+	--text: #c0c0c0;
+	--accent: #00ff00;
+}
+
+body[data-theme='tokyonight'] {
+	--bg: #1a1b26;
+	--text: #c0caf5;
+	--accent: #7aa2f7;
+}
+
+body[data-theme='synthwave'] {
+	--bg: #241b2f;
+	--text: #f4eeff;
+	--accent: #ff7edb;
+}
+
+body[data-theme='nord'] {
+	--bg: #2e3440;
+	--text: #d8dee9;
+	--accent: #88c0d0;
+}
+
 body {
 font-family: 'JetBrains Mono', monospace;
 
